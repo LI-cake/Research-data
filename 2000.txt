@@ -1,0 +1,336 @@
+Explanatory variables include 6 continuous variables.
+
+optimal discretization result of X1
+method             :  quantile
+number of intervals:  8
+intervals:
+ 2455.249 3409 3434.04 3443.946 3459.881 3505.314 3590.984 3744.149 4320.513
+numbers of data within intervals:
+ 144 143 143 143 143 143 143 143
+
+optimal discretization result of X2
+method             :  equal
+number of intervals:  9
+intervals:
+ 0.01263681 5.848154 11.68367 17.51919 23.35471 29.19022 35.02574 40.86126 46.69677 52.53229
+numbers of data within intervals:
+ 525 102 107 134 113 97 47 12 8
+
+optimal discretization result of X3
+method             :  equal
+number of intervals:  10
+intervals:
+ 0.09887695 10.99438 21.88989 32.7854 43.68091 54.57642 65.47192 76.36743 87.26294 98.15845 109.054
+numbers of data within intervals:
+ 552 125 166 129 100 49 15 4 3 2
+
+optimal discretization result of X4
+method             :  quantile
+number of intervals:  10
+intervals:
+ 0 0.003821404 0.005829636 0.006598589 0.009184769 0.009679973 0.009738852 0.009847206 0.01057074 0.01126088 0.01429929
+numbers of data within intervals:
+ 460 35 99 39 26 223 78 29 145 11
+
+optimal discretization result of X5
+method             :  equal
+number of intervals:  10
+intervals:
+ 117.4919 127.5905 137.6891 147.7877 157.8863 167.9849 178.0835 188.1821 198.2807 208.3793 218.4779
+numbers of data within intervals:
+ 26 259 520 183 69 47 26 11 2 2
+
+optimal discretization result of X6
+method             :  natural
+number of intervals:  7
+intervals:
+ -0.04918334 0.2146333 0.381975 0.4387167 0.4756583 0.52345 0.59905 0.7312
+numbers of data within intervals:
+ 5 53 145 358 395 139 50
+
+Geographical detectors results:
+
+Factor detector:
+  variable        qv          sig
+1       X1 0.2528621 8.954707e-10
+2       X2 0.5482092 4.874493e-10
+3       X3 0.5875723 6.665430e-10
+4       X4 0.3874619 5.068176e-10
+5       X5 0.1178057 6.074136e-10
+6       X6 0.3247693 6.359946e-10
+7       X7 0.2699392 7.738852e-10
+
+Risk detector:
+X1
+                  itv   meanrisk
+1 [2.46e+03,3.41e+03] 125.357770
+2 (3.41e+03,3.43e+03]   9.945160
+3 (3.43e+03,3.44e+03]   4.023911
+4 (3.44e+03,3.46e+03]   9.703285
+5 (3.46e+03,3.51e+03]  22.720220
+6 (3.51e+03,3.59e+03]  51.206060
+7 (3.59e+03,3.74e+03]  60.955751
+8 (3.74e+03,4.32e+03]  78.817141
+
+X2
+            itv  meanrisk
+1 [0.0126,5.85]   2.69357
+2   (5.85,11.7]  23.71956
+3   (11.7,17.5]  42.39272
+4   (17.5,23.4]  61.78799
+5   (23.4,29.2]  81.18749
+6     (29.2,35] 122.85170
+7     (35,40.9] 172.49557
+8   (40.9,46.7] 300.87214
+9   (46.7,52.5] 317.24476
+
+X3
+           itv   meanrisk
+1  [0.0989,11]   3.062027
+2    (11,21.9]  29.289050
+3  (21.9,32.8]  50.392860
+4  (32.8,43.7]  86.778863
+5  (43.7,54.6] 115.866352
+6  (54.6,65.5] 178.919506
+7  (65.5,76.4] 249.253840
+8  (76.4,87.3] 375.874561
+9  (87.3,98.2] 455.744802
+10  (98.2,109]  60.678925
+
+X4
+                 itv   meanrisk
+1        [0,0.00382]  27.571382
+2  (0.00382,0.00583]  61.199941
+3   (0.00583,0.0066]  54.237511
+4   (0.0066,0.00918]   7.896061
+5  (0.00918,0.00968]   2.322958
+6  (0.00968,0.00974]  12.893846
+7  (0.00974,0.00985]   7.579811
+8   (0.00985,0.0106] 131.434539
+9    (0.0106,0.0113] 149.336213
+10   (0.0113,0.0143] 227.368304
+
+X5
+         itv  meanrisk
+1  [117,128]  44.38640
+2  (128,138]  24.04474
+3  (138,148]  32.88571
+4  (148,158]  60.93526
+5  (158,168] 103.79741
+6  (168,178]  94.35713
+7  (178,188] 102.16724
+8  (188,198] 130.26636
+9  (198,208] 244.49693
+10 (208,218]  93.60722
+
+X6
+              itv  meanrisk
+1 [-0.0492,0.215]  52.72864
+2   (0.215,0.382]  53.78581
+3   (0.382,0.439]  32.81703
+4   (0.439,0.476]  23.72021
+5   (0.476,0.523]  32.56375
+6   (0.523,0.599] 163.80122
+7   (0.599,0.731]   0.00000
+
+X7
+  itv    meanrisk
+1   1  35.4029312
+2   2 141.5198890
+3   3  37.3410707
+4   4   2.4261838
+5   6   0.2814815
+
+X1
+             interval [2.46e+03,3.41e+03] (3.41e+03,3.43e+03] (3.43e+03,3.44e+03]
+1 [2.46e+03,3.41e+03]                <NA>                <NA>                <NA>
+2 (3.41e+03,3.43e+03]                   Y                <NA>                <NA>
+3 (3.43e+03,3.44e+03]                   Y                   N                <NA>
+4 (3.44e+03,3.46e+03]                   Y                   N                   N
+5 (3.46e+03,3.51e+03]                   Y                   Y                   Y
+6 (3.51e+03,3.59e+03]                   Y                   Y                   Y
+7 (3.59e+03,3.74e+03]                   Y                   Y                   Y
+8 (3.74e+03,4.32e+03]                   Y                   Y                   Y
+  (3.44e+03,3.46e+03] (3.46e+03,3.51e+03] (3.51e+03,3.59e+03] (3.59e+03,3.74e+03]
+1                <NA>                <NA>                <NA>                <NA>
+2                <NA>                <NA>                <NA>                <NA>
+3                <NA>                <NA>                <NA>                <NA>
+4                <NA>                <NA>                <NA>                <NA>
+5                   Y                <NA>                <NA>                <NA>
+6                   Y                   Y                <NA>                <NA>
+7                   Y                   Y                   N                <NA>
+8                   Y                   Y                   Y                   Y
+  (3.74e+03,4.32e+03]
+1                <NA>
+2                <NA>
+3                <NA>
+4                <NA>
+5                <NA>
+6                <NA>
+7                <NA>
+8                <NA>
+
+X2
+       interval [0.0126,5.85] (5.85,11.7] (11.7,17.5] (17.5,23.4] (23.4,29.2] (29.2,35]
+1 [0.0126,5.85]          <NA>        <NA>        <NA>        <NA>        <NA>      <NA>
+2   (5.85,11.7]             Y        <NA>        <NA>        <NA>        <NA>      <NA>
+3   (11.7,17.5]             Y           Y        <NA>        <NA>        <NA>      <NA>
+4   (17.5,23.4]             Y           Y           Y        <NA>        <NA>      <NA>
+5   (23.4,29.2]             Y           Y           Y           Y        <NA>      <NA>
+6     (29.2,35]             Y           Y           Y           Y           Y      <NA>
+7     (35,40.9]             Y           Y           Y           Y           Y         Y
+8   (40.9,46.7]             Y           Y           Y           Y           Y         Y
+9   (46.7,52.5]             Y           Y           Y           Y           Y         Y
+  (35,40.9] (40.9,46.7] (46.7,52.5]
+1      <NA>        <NA>        <NA>
+2      <NA>        <NA>        <NA>
+3      <NA>        <NA>        <NA>
+4      <NA>        <NA>        <NA>
+5      <NA>        <NA>        <NA>
+6      <NA>        <NA>        <NA>
+7      <NA>        <NA>        <NA>
+8         Y        <NA>        <NA>
+9         N           N        <NA>
+
+X3
+      interval [0.0989,11] (11,21.9] (21.9,32.8] (32.8,43.7] (43.7,54.6] (54.6,65.5]
+1  [0.0989,11]        <NA>      <NA>        <NA>        <NA>        <NA>        <NA>
+2    (11,21.9]           Y      <NA>        <NA>        <NA>        <NA>        <NA>
+3  (21.9,32.8]           Y         Y        <NA>        <NA>        <NA>        <NA>
+4  (32.8,43.7]           Y         Y           Y        <NA>        <NA>        <NA>
+5  (43.7,54.6]           Y         Y           Y           Y        <NA>        <NA>
+6  (54.6,65.5]           Y         Y           Y           Y           Y        <NA>
+7  (65.5,76.4]           Y         Y           Y           Y           Y           N
+8  (76.4,87.3]           Y         Y           Y           Y           Y           N
+9  (87.3,98.2]           Y         Y           Y           Y           Y           N
+10  (98.2,109]           N         N           N           N           N           N
+   (65.5,76.4] (76.4,87.3] (87.3,98.2] (98.2,109]
+1         <NA>        <NA>        <NA>       <NA>
+2         <NA>        <NA>        <NA>       <NA>
+3         <NA>        <NA>        <NA>       <NA>
+4         <NA>        <NA>        <NA>       <NA>
+5         <NA>        <NA>        <NA>       <NA>
+6         <NA>        <NA>        <NA>       <NA>
+7         <NA>        <NA>        <NA>       <NA>
+8            N        <NA>        <NA>       <NA>
+9            N           N        <NA>       <NA>
+10           N           Y           Y       <NA>
+
+X4
+            interval [0,0.00382] (0.00382,0.00583] (0.00583,0.0066] (0.0066,0.00918]
+1        [0,0.00382]        <NA>              <NA>             <NA>             <NA>
+2  (0.00382,0.00583]           Y              <NA>             <NA>             <NA>
+3   (0.00583,0.0066]           Y                 N             <NA>             <NA>
+4   (0.0066,0.00918]           Y                 Y                Y             <NA>
+5  (0.00918,0.00968]           Y                 Y                Y                N
+6  (0.00968,0.00974]           Y                 Y                Y                N
+7  (0.00974,0.00985]           Y                 Y                Y                N
+8   (0.00985,0.0106]           Y                 Y                Y                Y
+9    (0.0106,0.0113]           Y                 Y                Y                Y
+10   (0.0113,0.0143]           Y                 Y                Y                Y
+   (0.00918,0.00968] (0.00968,0.00974] (0.00974,0.00985] (0.00985,0.0106] (0.0106,0.0113]
+1               <NA>              <NA>              <NA>             <NA>            <NA>
+2               <NA>              <NA>              <NA>             <NA>            <NA>
+3               <NA>              <NA>              <NA>             <NA>            <NA>
+4               <NA>              <NA>              <NA>             <NA>            <NA>
+5               <NA>              <NA>              <NA>             <NA>            <NA>
+6                  Y              <NA>              <NA>             <NA>            <NA>
+7                  Y                 Y              <NA>             <NA>            <NA>
+8                  Y                 Y                 Y             <NA>            <NA>
+9                  Y                 Y                 Y                N            <NA>
+10                 Y                 Y                 Y                N               N
+   (0.0113,0.0143]
+1             <NA>
+2             <NA>
+3             <NA>
+4             <NA>
+5             <NA>
+6             <NA>
+7             <NA>
+8             <NA>
+9             <NA>
+10            <NA>
+
+X5
+    interval [117,128] (128,138] (138,148] (148,158] (158,168] (168,178] (178,188]
+1  [117,128]      <NA>      <NA>      <NA>      <NA>      <NA>      <NA>      <NA>
+2  (128,138]         N      <NA>      <NA>      <NA>      <NA>      <NA>      <NA>
+3  (138,148]         N         Y      <NA>      <NA>      <NA>      <NA>      <NA>
+4  (148,158]         N         Y         Y      <NA>      <NA>      <NA>      <NA>
+5  (158,168]         Y         Y         Y         Y      <NA>      <NA>      <NA>
+6  (168,178]         N         Y         Y         N         N      <NA>      <NA>
+7  (178,188]         Y         Y         Y         Y         N         N      <NA>
+8  (188,198]         N         Y         Y         N         N         N         N
+9  (198,208]         N         N         N         N         N         N         N
+10 (208,218]         N         N         N         N         N         N         N
+   (188,198] (198,208] (208,218]
+1       <NA>      <NA>      <NA>
+2       <NA>      <NA>      <NA>
+3       <NA>      <NA>      <NA>
+4       <NA>      <NA>      <NA>
+5       <NA>      <NA>      <NA>
+6       <NA>      <NA>      <NA>
+7       <NA>      <NA>      <NA>
+8       <NA>      <NA>      <NA>
+9          N      <NA>      <NA>
+10         N         N      <NA>
+
+X6
+         interval [-0.0492,0.215] (0.215,0.382] (0.382,0.439] (0.439,0.476] (0.476,0.523]
+1 [-0.0492,0.215]            <NA>          <NA>          <NA>          <NA>          <NA>
+2   (0.215,0.382]               N          <NA>          <NA>          <NA>          <NA>
+3   (0.382,0.439]               N             N          <NA>          <NA>          <NA>
+4   (0.439,0.476]               N             Y             N          <NA>          <NA>
+5   (0.476,0.523]               N             Y             N             Y          <NA>
+6   (0.523,0.599]               Y             Y             Y             Y             Y
+7   (0.599,0.731]               N             Y             Y             Y             Y
+  (0.523,0.599] (0.599,0.731]
+1          <NA>          <NA>
+2          <NA>          <NA>
+3          <NA>          <NA>
+4          <NA>          <NA>
+5          <NA>          <NA>
+6          <NA>          <NA>
+7             Y          <NA>
+
+X7
+  interval    1    2    3    4    6
+1        1 <NA> <NA> <NA> <NA> <NA>
+2        2    Y <NA> <NA> <NA> <NA>
+3        3    N    Y <NA> <NA> <NA>
+4        4    N    Y    Y <NA> <NA>
+5        6    N    Y    Y    N <NA>
+
+Interaction detector:
+  variable     X1     X2     X3     X4     X5     X6 X7
+1       X1     NA     NA     NA     NA     NA     NA NA
+2       X2 0.5777     NA     NA     NA     NA     NA NA
+3       X3 0.6336 0.6042     NA     NA     NA     NA NA
+4       X4 0.4651 0.6578 0.6680     NA     NA     NA NA
+5       X5 0.3684 0.5912 0.6102 0.4789     NA     NA NA
+6       X6 0.4969 0.6974 0.7223 0.6262 0.4295     NA NA
+7       X7 0.3658 0.6120 0.6232 0.4406 0.3655 0.4945 NA
+
+Ecological detector:
+  variable   X1   X2   X3   X4   X5   X6   X7
+1       X1 <NA> <NA> <NA> <NA> <NA> <NA> <NA>
+2       X2    Y <NA> <NA> <NA> <NA> <NA> <NA>
+3       X3    Y    N <NA> <NA> <NA> <NA> <NA>
+4       X4    Y    Y    Y <NA> <NA> <NA> <NA>
+5       X5    Y    Y    Y    Y <NA> <NA> <NA>
+6       X6    Y    Y    Y    Y    Y <NA> <NA>
+7       X7    N    Y    Y    Y    Y    Y <NA>
+> plot(datagdm)
+Optimal discretization process ...
+
+Optimal discretization result ...
+
+plot factor detectors ...
+
+plot risk mean values ...
+
+plot risk detectors ...
+
+plot interaction detectors ...
+
+plot ecological detectors ...
